@@ -2,316 +2,145 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="google-site-verification" content="uGQPsLSrdjggNkLpcvOoFfnp0AnO2GAreQcdEncaPMs" />
-<meta name="viewport" content="width=device-width,
- initial-scale=1.0">
-
+<meta name="google-site-verification" content="uGQPsLSrdjggNkLpcvOoFfnp0An02GAReQcdEncaPMs" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ASTROVAR7 | هندسة الوعي 2050</title>
-
-<meta name="description" content="ASTROVAR7 - منصة فكرية لتحليل الواقع بالمنطق، التكنولوجيا، الذكاء الاصطناعي وهندسة الوعي 2050">
+<meta name="description" content="ASTROVAR7 - منصة فكرية رقمية 2050 لتحليل الواقع بالمنطق، الذكاء الاصطناعي وهندسة الوعي">
 <meta name="keywords" content="ASTROVAR7, هندسة الوعي, الذكاء الاصطناعي, التكنولوجيا, التفكير النقدي">
 <meta name="author" content="ASTROVAR7">
-
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-scroll-behavior:smooth;
-}
-
-body{
-font-family:Tahoma, Arial, sans-serif;
-background:#050816;
-color:#fff;
-line-height:1.8;
-}
-
-header{
-height:100vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:20px;
-background:linear-gradient(135deg,#0c1445,#0066ff,#00d4ff);
-}
-
-header h1{
-font-size:4rem;
-margin-bottom:20px;
-letter-spacing:3px;
-}
-
-header p{
-font-size:1.3rem;
-max-width:700px;
-}
-
-.btn{
-display:inline-block;
-margin-top:25px;
-padding:14px 30px;
-background:#fff;
-color:#0066ff;
-border-radius:50px;
-text-decoration:none;
-font-weight:bold;
-transition:.3s;
-}
-
-.btn:hover{
-transform:scale(1.05);
-}
-
-nav{
-position:sticky;
-top:0;
-background:#09111f;
-padding:15px;
-text-align:center;
-z-index:100;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin:10px;
-font-weight:bold;
-}
-
-section{
-padding:80px 20px;
-max-width:1100px;
-margin:auto;
-}
-
-h2{
-text-align:center;
-margin-bottom:40px;
-font-size:2rem;
-color:#00d4ff;
-}
-
-.about{
-text-align:center;
-font-size:1.1rem;
-max-width:800px;
-margin:auto;
-}
-
-.socials{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-gap:20px;
-}
-
-.card{
-background:#121c33;
-padding:25px;
-border-radius:20px;
-text-align:center;
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-5px);
-box-shadow:0 0 20px rgba(0,212,255,.3);
-}
-
-.card a{
-color:#00d4ff;
-text-decoration:none;
-font-weight:bold;
-}
-
-.projects{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
-
-.project{
-background:#121c33;
-padding:25px;
-border-radius:20px;
-}
-
-.contact{
-text-align:center;
-}
-
-.contact a{
-color:#00d4ff;
-text-decoration:none;
-}
-
-footer{
-background:#09111f;
-padding:30px;
-text-align:center;
-color:#b8b8b8;
-}
-
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+body{font-family:Tahoma,Arial,sans-serif;background:#050816;color:#fff;line-height:1.8;}
+header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:linear-gradient(135deg,#0c1445,#0066ff,#00d4ff);}
+header h1{font-size:4rem;margin-bottom:20px;letter-spacing:3px;}
+header p{font-size:1.3rem;max-width:700px;}
+.btn{display:inline-block;margin-top:25px;padding:14px 30px;background:#fff;color:#0066ff;border-radius:50px;text-decoration:none;font-weight:bold;transition:.3s;}
+.btn:hover{transform:scale(1.05);}
+.lang-bar{position:fixed;top:60px;left:50%;transform:translateX(-50%);display:flex;gap:8px;background:rgba(255,255,255,0.2);padding:8px 16px;border-radius:30px;z-index:200;backdrop-filter:blur(10px);}
+.lang-btn{border:none;background:transparent;font-size:20px;cursor:pointer;padding:4px 10px;border-radius:20px;transition:.3s;color:white;}
+.lang-btn:hover{background:rgba(255,255,255,0.3);}
+.lang-btn.active{background:white;color:#0066ff;}
+nav{position:sticky;top:0;background:#09111f;padding:15px;text-align:center;z-index:100;}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold;}
+section{padding:80px 20px;max-width:1100px;margin:auto;}
+h2{text-align:center;margin-bottom:40px;font-size:2rem;color:#00d4ff;}
+.about{text-align:center;font-size:1.1rem;max-width:800px;margin:auto;}
+.socials{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+.card{background:#121c33;padding:25px;border-radius:20px;text-align:center;transition:.3s;}
+.card:hover{transform:translateY(-5px);box-shadow:0 0 20px rgba(0,212,255,.3);}
+.card h3{margin-bottom:10px;}
+.card p{margin-bottom:15px;font-size:.95rem;opacity:.85;}
+.card a{color:#00d4ff;text-decoration:none;font-weight:bold;}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+.project{background:#121c33;padding:25px;border-radius:20px;text-align:center;transition:.3s;}
+.project:hover{transform:translateY(-5px);}
+.project h3{color:#00d4ff;margin-bottom:10px;}
+.contact{text-align:center;}
+.contact a{color:#00d4ff;text-decoration:none;}
+footer{background:#09111f;padding:30px;text-align:center;color:#b8b8b8;}
+.substack-section{background:linear-gradient(135deg,#0a1628,#1a2a4a);border-radius:25px;padding:50px 30px;margin:40px auto;max-width:900px;box-shadow:0 0 40px rgba(255,35,101,0.15);border:1px solid rgba(255,35,101,0.3);}
+.substack-section h2{color:#ff2365;}
+.substack-badge{display:inline-block;background:#ff2365;color:white;padding:6px 18px;border-radius:30px;font-size:.85rem;font-weight:bold;margin-bottom:20px;}
+.substack-features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:30px 0;}
+.feature{background:rgba(255,35,101,0.08);padding:20px;border-radius:15px;text-align:center;transition:.3s;}
+.feature:hover{background:rgba(255,35,101,0.18);transform:translateY(-3px);}
+.feature .icon{font-size:2rem;margin-bottom:10px;}
+.feature h4{color:#ff2365;margin-bottom:8px;}
+.substack-cta{display:inline-block;background:#ff2365;color:white;padding:16px 40px;border-radius:50px;text-decoration:none;font-weight:bold;font-size:1.1rem;transition:.3s;box-shadow:0 4px 20px rgba(255,35,101,0.4);}
+.substack-cta:hover{transform:scale(1.05);box-shadow:0 6px 30px rgba(255,35,101,0.6);}
+.substack-note{text-align:center;margin-top:20px;font-size:.9rem;opacity:.7;}
 </style>
 </head>
-
 <body>
 
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('ar')">🇹🇳</button>
+  <button class="lang-btn" onclick="setLang('fr')">🇫🇷</button>
+  <button class="lang-btn" onclick="setLang('en')">🇬🇧</button>
+</div>
+
 <header>
-
 <h1>ASTROVAR7</h1>
-
-<p>
-نحلل الواقع بالمنطق لنرسخ الفكرة لا لنجمع الإعجابات
-</p>
-
-<a class="btn" href="#social">
-اكتشف المنصة
-</a>
-
+<p data-ar="نحلل الواقع بالمنطق لترسيخ الفكرة لا لنجمع الإعجابات" data-fr="Nous analysons la réalité avec logique pour consolider l'idée, non pour récolter des likes" data-en="We analyze reality through logic to solidify the idea, not to collect likes">نحلل الواقع بالمنطق لترسيخ الفكرة لا لنجمع الإعجابات</p>
+<a class="btn" href="#social" data-ar="اكتشف المنصة" data-fr="Découvrir la plateforme" data-en="Discover the platform">اكتشف المنصة</a>
 </header>
 
 <nav>
-<a href="#about">من نحن</a>
-<a href="#social">المنصات</a>
-<a href="#projects">المشاريع</a>
-<a href="#contact">التواصل</a>
+<a href="#about" data-ar="من نحن" data-fr="À propos" data-en="About">من نحن</a>
+<a href="#social" data-ar="المنصات" data-fr="Plateformes" data-en="Platforms">المنصات</a>
+<a href="#projects" data-ar="المشاريع" data-fr="Projets" data-en="Projects">المشاريع</a>
+<a href="#articles" data-ar="المقالات" data-fr="Articles" data-en="Articles">المقالات</a>
+<a href="#contact" data-ar="التواصل" data-fr="Contact" data-en="Contact">التواصل</a>
 </nav>
 
 <section id="about">
-
-<h2>هندسة الوعي 2050</h2>
-
+<h2 data-ar="هندسة الوعي 2050" data-fr="Ingénierie de la Conscience 2050" data-en="Consciousness Engineering 2050">هندسة الوعي 2050</h2>
 <div class="about">
-
-<p>
-ASTROVAR7 منصة فكرية رقمية تهدف إلى تحليل الواقع بمنهج منطقي،
-وتشجيع التفكير النقدي واستكشاف التكنولوجيا والذكاء الاصطناعي
-والتحولات التي ستعيد تشكيل الإنسان والمجتمع خلال العقود القادمة.
-</p>
-
+<p data-ar="منصة فكرية رقمية تهدف إلى تحليل الواقع بمنهج منطقي، وتشجيع التفكير النقدي واستكشاف التكنولوجيا والذكاء الاصطناعي والتحولات التي ستعيد تشكيل الإنسان والمجتمع خلال العقود القادمة." data-fr="Plateforme intellectuelle numérique visant à analyser la réalité de manière logique, encourager la pensée critique, explorer la technologie et l'IA, et les transformations qui façonneront l'humain et la société dans les décennies à venir." data-en="A digital intellectual platform aiming to analyze reality logically, encourage critical thinking, explore technology and AI, and the transformations that will reshape humanity and society in the coming decades.">منصة فكرية رقمية تهدف إلى تحليل الواقع بمنهج منطقي، وتشجيع التفكير النقدي واستكشاف التكنولوجيا والذكاء الاصطناعي والتحولات التي ستعيد تشكيل الإنسان والمجتمع خلال العقود القادمة.</p>
 </div>
-
 </section>
 
 <section id="social">
-
-<h2>جميع المنصات</h2>
-
+<h2 data-ar="جميع المنصات" data-fr="Toutes les plateformes" data-en="All platforms">جميع المنصات</h2>
 <div class="socials">
-
-<div class="card">
-<h3>TikTok</h3>
-<p>المحتوى الرئيسي والتحليلات</p>
-
-<a href="https://www.tiktok.com/@astrovar7" target="_blank">
-زيارة الحساب
-</a>
+<div class="card"><h3>TikTok</h3><p data-ar="المحتوى الرئيسي والتحليلات" data-fr="Contenu principal et analyses" data-en="Main content and analysis">المحتوى الرئيسي والتحليلات</p><a href="https://www.tiktok.com/@astrovar7" target="_blank" data-ar="زيارة الحساب" data-fr="Visiter le compte" data-en="Visit account">زيارة الحساب</a></div>
+<div class="card"><h3>YouTube</h3><p data-ar="الفيديوهات الطويلة" data-fr="Vidéos longues" data-en="Long videos">الفيديوهات الطويلة</p><a href="https://youtube.com/@astrovar7" target="_blank" data-ar="زيارة القناة" data-fr="Visiter la chaîne" data-en="Visit channel">زيارة القناة</a></div>
+<div class="card"><h3>Instagram</h3><p data-ar="المحتوى البصري" data-fr="Contenu visuel" data-en="Visual content">المحتوى البصري</p><a href="https://www.instagram.com/astrovar7" target="_blank" data-ar="زيارة الحساب" data-fr="Visiter le compte" data-en="Visit account">زيارة الحساب</a></div>
+<div class="card"><h3>X</h3><p data-ar="الأفكار والمنشورات" data-fr="Idées et publications" data-en="Ideas and posts">الأفكار والمنشورات</p><a href="https://x.com/ARdhaounia51938" target="_blank" data-ar="زيارة الحساب" data-fr="Visiter le compte" data-en="Visit account">زيارة الحساب</a></div>
+<div class="card"><h3>Linktree</h3><p data-ar="جميع الروابط" data-fr="Tous les liens" data-en="All links">جميع الروابط</p><a href="https://linktr.ee/astrovar7" target="_blank" data-ar="فتح الرابط" data-fr="Ouvrir le lien" data-en="Open link">فتح الرابط</a></div>
+<div class="card" style="background:#2a1020;border:1px solid #ff2365;"><h3>📝 Substack</h3><p data-ar="المقالات الفكرية العميقة" data-fr="Articles intellectuels profonds" data-en="Deep intellectual articles">المقالات الفكرية العميقة</p><a href="https://substack.com/@astrovar7" target="_blank" style="color:#ff2365;" data-ar="اقرأ المقالات" data-fr="Lire les articles" data-en="Read articles">اقرأ المقالات</a></div>
 </div>
-
-<div class="card">
-<h3>YouTube</h3>
-<p>الفيديوهات الطويلة</p>
-<a href="https://www.youtube.com/@astrovar7" target="_blank">
-زيارة القناة
-</a>
-</div>
-
-<div class="card">
-<h3>Instagram</h3>
-<p>المحتوى البصري</p>
-<a href="https://www.instagram.com/astrovar7" target="_blank">
-زيارة الحساب
-</a>
-</div>
-
-<div class="card">
-<h3>X</h3>
-<p>الأفكار والمنشورات</p>
-<a href="https://x.com/ARdhaounia51938" target="_blank">
-زيارة الحساب
-</a>
-</div>
-
-<div class="card">
-<h3>Linktree</h3>
-<p>جميع الروابط</p>
-<a href="https://linktr.ee/astrovar7" target="_blank">
-فتح الرابط
-</a>
-</div>
-
-</div>
-
 </section>
 
 <section id="projects">
-
-<h2>المشاريع</h2>
-
-<div class="projects">
-
-<div class="project">
-<h3>هندسة الوعي 2050</h3>
-<p>
-دراسة مستقبل الإنسان والتقنية والذكاء الاصطناعي.
-</p>
+<h2 data-ar="المشاريع" data-fr="Projets" data-en="Projects">المشاريع</h2>
+<div class="projects-grid">
+<div class="project"><h3 data-ar="هندسة الوعي 2050" data-fr="Ingénierie de la Conscience 2050" data-en="Consciousness Engineering 2050">هندسة الوعي 2050</h3><p data-ar="دراسة مستقبل الإنسان والتقنية والذكاء الاصطناعي" data-fr="Étude du futur de l'humain, de la technologie et de l'IA" data-en="Study of the future of humanity, technology and AI">دراسة مستقبل الإنسان والتقنية والذكاء الاصطناعي</p></div>
+<div class="project"><h3 data-ar="التفكير النقدي" data-fr="Pensée critique" data-en="Critical Thinking">التفكير النقدي</h3><p data-ar="إعادة النظر في الأفكار والمفاهيم السائدة بطريقة منهجية" data-fr="Revoir les idées et concepts dominants de manière méthodique" data-en="Revisiting dominant ideas and concepts methodically">إعادة النظر في الأفكار والمفاهيم السائدة بطريقة منهجية</p></div>
+<div class="project"><h3 data-ar="التاريخ والتكنولوجيا" data-fr="Histoire et technologie" data-en="History and Technology">التاريخ والتكنولوجيا</h3><p data-ar="تحليل التحولات العلمية والتكنولوجية عبر الزمن" data-fr="Analyse des transformations scientifiques et technologiques à travers le temps" data-en="Analysis of scientific and technological shifts through time">تحليل التحولات العلمية والتكنولوجية عبر الزمن</p></div>
 </div>
-
-<div class="project">
-<h3>التفكير النقدي</h3>
-<p>
-إعادة النظر في الأفكار والمفاهيم السائدة بطريقة منهجية.
-</p>
-</div>
-
-<div class="project">
-<h3>التاريخ والتكنولوجيا</h3>
-<p>
-تحليل التحولات العلمية والتكنولوجية عبر الزمن.
-</p>
-</div>
-
-</div>
-
 </section>
 
-<section id="contact">
-
-<h2>التواصل</h2>
-
-<div class="contact">
-
-<p>
-البريد الإلكتروني:
-</p>
-
-<p>
-<a href="mailto:astrovar77@gmail.com">
-astrovar77@gmail.com
-</a>
-</p>
-
-<br>
-
-<p>
-تابع ASTROVAR7 على جميع المنصات الاجتماعية.
-</p>
-
+<section id="articles">
+<div class="substack-section">
+<div style="text-align:center;"><span class="substack-badge" data-ar="✨ منصة حصرية" data-fr="✨ Plateforme exclusive" data-en="✨ Exclusive platform">✨ منصة حصرية</span></div>
+<h2 data-ar="📝 المقالات الفكرية" data-fr="📝 Articles Intellectuels" data-en="📝 Intellectual Articles">📝 المقالات الفكرية</h2>
+<p style="text-align:center;max-width:700px;margin:0 auto 30px;font-size:1.15rem;opacity:.9;" data-ar="مشروع ASTROVAR7 على Substack — مساحة للتحليل العميق، التفكير النقدي، والكتابة التي تتجاوز الضجيج." data-fr="Le projet ASTROVAR7 sur Substack — un espace d'analyse profonde, de pensée critique et d'écriture au-delà du bruit." data-en="The ASTROVAR7 project on Substack — a space for deep analysis, critical thinking, and writing beyond the noise.">مشروع ASTROVAR7 على Substack — مساحة للتحليل العميق، التفكير النقدي، والكتابة التي تتجاوز الضجيج.</p>
+<div class="substack-features">
+<div class="feature"><div class="icon">🧠</div><h4 data-ar="تحليلات عميقة" data-fr="Analyses profondes" data-en="Deep analysis">تحليلات عميقة</h4><p data-ar="ليست عناوين، بل أفكار" data-fr="Pas de titres, des idées" data-en="Ideas, not headlines">ليست عناوين، بل أفكار</p></div>
+<div class="feature"><div class="icon">📚</div><h4 data-ar="سلسلة 2050" data-fr="Série 2050" data-en="2050 Series">سلسلة 2050</h4><p data-ar="هندسة الوعي عبر المقالات" data-fr="Conscience à travers les articles" data-en="Consciousness through articles">هندسة الوعي عبر المقالات</p></div>
+<div class="feature"><div class="icon">🌍</div><h4 data-ar="لغة عالمية" data-fr="Portée mondiale" data-en="Global reach">لغة عالمية</h4><p data-ar="جمهور يقرأ فعلاً" data-fr="Un public qui lit vraiment" data-en="An audience that truly reads">جمهور يقرأ فعلاً</p></div>
 </div>
+<div style="text-align:center;">
+<a class="substack-cta" href="https://substack.com/@astrovar7" target="_blank" data-ar="🔥 اشترك مجانًا في المقالات" data-fr="🔥 Abonnez-vous gratuitement" data-en="🔥 Subscribe for free">🔥 اشترك مجانًا في المقالات</a>
+<p class="substack-note" data-ar="لا إعلانات • لا ضجيج • أفكار فقط" data-fr="Sans pubs • Sans bruit • Idées seulement" data-en="No ads • No noise • Only ideas">لا إعلانات • لا ضجيج • أفكار فقط</p>
+</div>
+</div>
+</section>
 
+<section id="contact" class="contact">
+<h2 data-ar="التواصل" data-fr="Contact" data-en="Contact">التواصل</h2>
+<p data-ar="البريد الإلكتروني:" data-fr="Email:" data-en="Email:">البريد الإلكتروني:</p>
+<p><a href="mailto:astrovar77@gmail.com">astrovar77@gmail.com</a></p>
+<br>
+<p data-ar="تابع ASTROVAR7 على جميع المنصات الاجتماعية." data-fr="Suivez ASTROVAR7 sur toutes les plateformes sociales." data-en="Follow ASTROVAR7 on all social platforms.">تابع ASTROVAR7 على جميع المنصات الاجتماعية.</p>
 </section>
 
 <footer>
-
-<p>
-© 2026 ASTROVAR7 - Engineering Consciousness 2050
-</p>
-
+<p>© 2026 ASTROVAR7 🇹🇳 - Engineering Consciousness 2050</p>
 </footer>
+
+<script>
+function setLang(lang){
+  document.querySelectorAll('[data-ar]').forEach(el=>{
+    el.textContent=el.getAttribute('data-'+lang);
+  });
+  document.documentElement.dir=(lang==='ar')?'rtl':'ltr';
+  document.documentElement.lang=lang;
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+  event.target.classList.add('active');
+}
+</script>
 
 </body>
 </html>
